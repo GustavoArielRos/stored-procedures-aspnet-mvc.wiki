@@ -21,3 +21,9 @@
 ![image](https://github.com/user-attachments/assets/f5468dd4-ac68-498d-8ca4-94aba249b335)
 
 ![image](https://github.com/user-attachments/assets/b798bfa2-508d-41a7-9785-85498743b71e)
+
+* NÃO PODE DAR "DELETE" SEM O "WHERE" SE NÃO VOCE VAI DELETAR TODOS OS REGISTROS DAQUELA TABELA
+
+![image](https://github.com/user-attachments/assets/5be2385c-0e95-47e9-9c7e-872467a9d37a)
+
+![image](https://github.com/user-attachments/assets/56a232da-367e-4939-9bc4-9bbc74f41072)
